@@ -1,0 +1,25 @@
+{
+  "name": "MailMind AI Email Client",
+  "short_name": "MailMind",
+  "description": "AI-first universal email client for Gmail, Office 365, Yahoo, AOL, and IMAP.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#101828",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Compose",
+      "short_name": "Compose",
+      "url": "/?compose=true",
+      "description": "Start a new email"
+    }
+  ]
+}
